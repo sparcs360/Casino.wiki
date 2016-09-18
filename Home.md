@@ -3,5 +3,5 @@ Welcome to the Casino wiki!
 * [[Architecture]]
 * [[Use Cases]]
 * [[Components]]
-* [[Class Model]]
+* [[Game Class Model]]
 * [[Game Workflow]]
