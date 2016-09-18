@@ -1,5 +1,5 @@
-![yuml](http://yuml.me/691a796d)
+![yuml](http://yuml.me/fdeadae4)
 
 ***
 
-[edit](http://yuml.me/edit/691a796d)
+[edit with yuml](http://yuml.me/edit/fdeadae4)
